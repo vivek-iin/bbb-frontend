@@ -1,5 +1,7 @@
 {
   "compilerOptions": {
+    "target": "ES6", // or "ES2020", "ESNext" etc.
+    "lib": ["ES6", "DOM"], // <-- Add this line
     "paths": {
       "@/*": ["./*"]
     }
